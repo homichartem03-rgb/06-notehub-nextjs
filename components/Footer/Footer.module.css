@@ -1,0 +1,16 @@
+.footer {
+  margin-top: auto;
+  padding: 24px 32px;
+  border-top: 1px solid #ddd;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.wrap {
+  display: flex;
+  gap: 16px;
+}

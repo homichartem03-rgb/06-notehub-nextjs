@@ -1,0 +1,27 @@
+.main {
+  flex: 1;
+  padding: 32px 24px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #0a66c2;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
