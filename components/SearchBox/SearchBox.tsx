@@ -1,3 +1,5 @@
+"use client";
+
 import type { ChangeEvent } from "react";
 import css from "./SearchBox.module.css";
 
@@ -6,7 +8,10 @@ interface SearchBoxProps {
   onChange: (value: string) => void;
 }
 
-function SearchBox({ value, onChange }: SearchBoxProps) {
+export default function SearchBox({
+  value,
+  onChange,
+}: SearchBoxProps) {
   const handleChange = (event: ChangeEvent<HTMLInputElement>) => {
     onChange(event.target.value);
   };
@@ -21,5 +26,3 @@ function SearchBox({ value, onChange }: SearchBoxProps) {
     />
   );
 }
-
-export default SearchBox;

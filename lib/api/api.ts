@@ -1,5 +1,5 @@
 import axios from "axios";
-import type { Note } from "../../types/note";
+import type { Note } from "@/types/note";
 
 const API_URL = "https://notehub-public.goit.study/api";
 const TOKEN = process.env.NEXT_PUBLIC_NOTEHUB_TOKEN;

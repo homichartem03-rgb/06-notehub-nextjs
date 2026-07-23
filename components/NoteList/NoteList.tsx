@@ -1,7 +1,7 @@
 "use client";
 
-import { useMutation, useQueryClient } from "@tanstack/react-query";
 import Link from "next/link";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
 
 import { deleteNote } from "@/lib/api/api";
 import type { Note } from "@/types/note";
@@ -11,7 +11,9 @@ interface NoteListProps {
   notes: Note[];
 }
 
-export default function NoteList({ notes }: NoteListProps) {
+export default function NoteList({
+  notes,
+}: NoteListProps) {
   const queryClient = useQueryClient();
 
   const deleteMutation = useMutation({
@@ -38,7 +40,10 @@ export default function NoteList({ notes }: NoteListProps) {
           <div className={css.footer}>
             <span className={css.tag}>{note.tag}</span>
 
-            <Link href={`/notes/${note.id}`}>
+            <Link
+              href={`/notes/${note.id}`}
+              className={css.link}
+            >
               View details
             </Link>
 
